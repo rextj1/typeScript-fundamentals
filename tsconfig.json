@@ -1,0 +1,46 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./src",            // Source TypeScript files
+    "outDir": "./dist",            // Compiled JS goes here
+
+    // Environment Settings
+    // See also https://aka.ms/tsconfig/module
+    "module": "ESNext",            // Browser-compatible ES modules (replaces nodenext)
+    "target": "esnext",            // Supports async/await
+    "types": [],                    // No ambient types
+    // For Node.js: "types": ["node"], npm install -D @types/node
+    "lib": ["ESNext", "DOM"],      // DOM APIs + modern JS
+
+    // Other Outputs
+    "sourceMap": true,             // Generate JS source maps for debugging
+    "declaration": false,          // Do not generate .d.ts files for browser
+    "declarationMap": false,       // Do not generate .d.ts.map files
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Style Options
+    // "noImplicitReturns": true,
+    // "noImplicitOverride": true,
+    // "noUnusedLocals": true,
+    // "noUnusedParameters": true,
+    // "noFallthroughCasesInSwitch": true,
+    // "noPropertyAccessFromIndexSignature": true,
+
+    // Recommended Options
+    "strict": true,
+    // "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+    "esModuleInterop": true,                // Allows default imports from CommonJS modules
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*"],                  // Include all TS files in src
+  "exclude": ["node_modules"]              // Exclude node_modules
+}
